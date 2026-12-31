@@ -1,4 +1,4 @@
-#Topological insulators are electronic materials that cannot be adiabatically connected to
+Topological insulators are electronic materials that cannot be adiabatically connected to
 conventional insulators and semiconductors. They have a bulk band gap like an ordinary insu-
 lator, but they host conducting states on their boundaries, called edge states, that are robust
 to imperfections that preserve the protecting symmetry. With topological insulators, we can
